@@ -1,0 +1,260 @@
+{
+ "parts": [
+  {
+   "n": 1,
+   "title": "",
+   "audio": "audio/part1.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 1,
+     "to": 10,
+     "head": "Questions 1–10",
+     "instr": [
+      "Complete the form below.",
+      "Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer."
+     ],
+     "html": "<p class=\"n-title\"><strong>AA Property Rentals</strong></p><p>Where property required: Birmingham</p><p class=\"n-h\"><strong>Personal details</strong></p><p>Name: Kevin Walker</p><p>Address: [[1]] Road, West Bromwich</p><p>Phone: [[2]]</p><p>Occupation: [[3]]</p><p class=\"n-h\"><strong>Details of property wanted</strong></p><p>A two-bedroom, [[4]] apartment to rent</p><p>Maximum rent £650 a month</p><p>The bedrooms must be [[5]]</p><p>Date required: [[6]]</p><p>If possible, the apartment should:</p><ul><li>have a [[7]] or a [[8]]</li><li>be near a [[9]]</li><li>have a large [[10]]</li></ul>"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "",
+   "audio": "audio/part2.mp3",
+   "groups": [
+    {
+     "type": "mcq",
+     "from": 11,
+     "to": 16,
+     "head": "Questions 11–16",
+     "instr": [
+      "Choose the correct letter, <strong>A</strong>, <strong>B</strong> or <strong>C</strong>."
+     ],
+     "items": [
+      {
+       "n": 11,
+       "q": "Compared to last year’s storm, this year",
+       "options": {
+        "A": "more houses in the area were affected.",
+        "B": "the water levels rose much higher.",
+        "C": "there was more severe damage to trees."
+       }
+      },
+      {
+       "n": 12,
+       "q": "According to the speaker, what should you do if your home has been flooded?",
+       "options": {
+        "A": "switch off the electricity",
+        "B": "try to drain the water",
+        "C": "wait for a few days"
+       }
+      },
+      {
+       "n": 13,
+       "q": "What does the speaker advise residents to do with their garden waste?",
+       "options": {
+        "A": "put it in a special bin",
+        "B": "take it to the council rubbish centre",
+        "C": "pile it next to the road"
+       }
+      },
+      {
+       "n": 14,
+       "q": "People who cannot cook food should",
+       "options": {
+        "A": "pick up vouchers from the council office",
+        "B": "get a meal in the community centre",
+        "C": "arrange for food to be brought to their home"
+       }
+      },
+      {
+       "n": 15,
+       "q": "People who want to help out are asked to",
+       "options": {
+        "A": "contact their local council office",
+        "B": "come to the community centre in the morning",
+        "C": "bring their tools to the council office"
+       }
+      },
+      {
+       "n": 16,
+       "q": "What problem should residents report to the council?",
+       "options": {
+        "A": "an increased number of mosquitoes",
+        "B": "native animals found in unusual places",
+        "C": "contaminated water"
+       }
+      }
+     ],
+     "title": "Storm Clean-up"
+    },
+    {
+     "type": "box",
+     "from": 17,
+     "to": 20,
+     "head": "Questions 17–20",
+     "instr": [
+      "What comment does the speaker make about each of the following places?",
+      "Choose <strong>FOUR</strong> answers from the box and write the correct letter, <strong>A–F</strong>, next to Questions 17–20."
+     ],
+     "boxTitle": "Comments",
+     "options": {
+      "A": "It can’t be reached by car.",
+      "B": "Repairs are now finished.",
+      "C": "Planned work has been cancelled.",
+      "D": "Help is needed to move furniture.",
+      "E": "New equipment will be bought.",
+      "F": "Part of the building is damaged."
+     },
+     "after": false,
+     "items": [
+      {
+       "n": 17,
+       "t": "The school"
+      },
+      {
+       "n": 18,
+       "t": "The hospital"
+      },
+      {
+       "n": 19,
+       "t": "The High Street"
+      },
+      {
+       "n": 20,
+       "t": "The bikeway"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "",
+   "audio": "audio/part3.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 21,
+     "to": 30,
+     "head": "Questions 21–30",
+     "instr": [
+      "Complete the notes below.",
+      "Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer."
+     ],
+     "html": "<p class=\"n-title\"><strong>Possible Course Change</strong></p><p>Name of student: Sally Layman</p><p>Current course: [[21]]</p><p>Date started: [[22]]</p><p>Courses interested in:</p><ul><li>1st choice: [[23]]</li><li>2nd choice: [[24]]</li></ul><div class=\"tablewrap\"><table class=\"qtable\"><tr><th>Problem</th><th>Strategies tried</th><th>Further strategies suggested</th></tr><tr><td>finds [[25]] difficult</td><td>recording them</td><td>join other students in a [[26]]</td></tr><tr><td>[[27]]</td><td>talking to tutor</td><td>arrange meetings in advance</td></tr><tr><td>bad assignment</td><td>more background reading</td><td>[[28]]</td></tr></table></div><p>Date for next meeting: [[29]] at 3.30 p.m.</p><p>With: [[30]]</p>"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "",
+   "audio": "audio/part4.mp3",
+   "groups": [
+    {
+     "type": "mcq",
+     "from": 31,
+     "to": 40,
+     "head": "Questions 31–40",
+     "instr": [
+      "Choose the correct letter, <strong>A</strong>, <strong>B</strong> or <strong>C</strong>."
+     ],
+     "items": [
+      {
+       "n": 31,
+       "q": "The museum started displaying perfume ornaments when",
+       "options": {
+        "A": "a collection was donated",
+        "B": "the public showed an interest in them",
+        "C": "an expert decided some of them were valuable"
+       }
+      },
+      {
+       "n": 32,
+       "q": "People needed to wear perfume in the 11th century because",
+       "options": {
+        "A": "washing was considered dangerous",
+        "B": "soap was not generally available",
+        "C": "water shortages were common"
+       }
+      },
+      {
+       "n": 33,
+       "q": "The perfume ornament known as a ‘pomander’ took its name from",
+       "options": {
+        "A": "the substance it was made of",
+        "B": "the liquid inside it",
+        "C": "the person who invented it"
+       }
+      },
+      {
+       "n": 34,
+       "q": "In medieval times, it was thought that wearing perfume made people",
+       "options": {
+        "A": "more wealthy",
+        "B": "more attractive",
+        "C": "more cheerful"
+       }
+      },
+      {
+       "n": 35,
+       "q": "Craftsmen found ways of preventing liquid perfume from",
+       "options": {
+        "A": "being spilled",
+        "B": "drying up",
+        "C": "losing its scent"
+       }
+      },
+      {
+       "n": 36,
+       "q": "The perfume in a vinaigrette was",
+       "options": {
+        "A": "preserved in solid form",
+        "B": "absorbed by a sponge",
+        "C": "heated over a flame"
+       }
+      },
+      {
+       "n": 37,
+       "q": "Which part of the vinaigrette was made of gold?",
+       "options": {
+        "A": "the inside",
+        "B": "the outside",
+        "C": "the lid"
+       }
+      },
+      {
+       "n": 38,
+       "q": "Perfume bottles used in the mid-19th century",
+       "options": {
+        "A": "were imports from outside Europe",
+        "B": "could be bought by large numbers of people",
+        "C": "were usually made of horn"
+       }
+      },
+      {
+       "n": 39,
+       "q": "Tiffany bottles",
+       "options": {
+        "A": "were produced by a number of companies",
+        "B": "could only be bought from catalogues",
+        "C": "showed skilled use of crystal"
+       }
+      },
+      {
+       "n": 40,
+       "q": "The ‘Vanity’ was",
+       "options": {
+        "A": "used for storing cosmetics",
+        "B": "the smallest perfume ornament ever made",
+        "C": "developed in the 1950s"
+       }
+      }
+     ],
+     "title": "Perfume Ornaments"
+    }
+   ]
+  }
+ ]
+}
